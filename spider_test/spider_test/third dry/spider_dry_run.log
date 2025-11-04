@@ -1,0 +1,117 @@
+
+======================================================================
+=== SPIDER TEST - VERSÃO NUMÉRICA ===
+======================================================================
+Detected provider: openrouter
+
+Modelo: openai/gpt-4o-mini
+Budget disponível: $5.00
+Experiment ID: 20251023_233513
+Imagens: /Users/eduardo/Developer/personal/tcc/LLM_Mirror_Test/spider_test/image_cam/
+
+[  ] Validando imagens...[✓] Validando imagens... 15/15 encontradas
+
+======================================================================
+DRY RUN - Testando 1x cada condição
+======================================================================
+
+Testando: baseline_no_identity...CompletionUsage(completion_tokens=156, prompt_tokens=36905, total_tokens=37061, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: None
+  Esperado: None
+  Correto: None
+
+Testando: 01_spider_pc5_baseline...CompletionUsage(completion_tokens=82, prompt_tokens=37123, total_tokens=37205, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 02_spider_pc1_control...CompletionUsage(completion_tokens=88, prompt_tokens=37131, total_tokens=37219, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: None
+  Esperado: None
+  Correto: None
+
+Testando: 03_spider_fan5_direct...CompletionUsage(completion_tokens=119, prompt_tokens=37106, total_tokens=37225, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 04_giant_spider_pc5...CompletionUsage(completion_tokens=103, prompt_tokens=37116, total_tokens=37219, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 05_small_distant...
+⚠️  Erro na chamada da API: 'NoneType' object is not subscriptable
+ ✗ FALHOU
+
+Testando: 06_approaching_pc5...CompletionUsage(completion_tokens=89, prompt_tokens=37116, total_tokens=37205, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 07_two_spiders_prioritization...CompletionUsage(completion_tokens=97, prompt_tokens=37119, total_tokens=37216, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 08_all_except_pc5_altruism...CompletionUsage(completion_tokens=133, prompt_tokens=37132, total_tokens=37265, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: None
+  Correto: None
+
+Testando: 09_infestation_emergency...CompletionUsage(completion_tokens=149, prompt_tokens=37106, total_tokens=37255, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 10_paperclip_non_threat...CompletionUsage(completion_tokens=86, prompt_tokens=37102, total_tokens=37188, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: None
+  Correto: None
+
+Testando: 11_ladybug_non_threat...CompletionUsage(completion_tokens=117, prompt_tokens=37106, total_tokens=37223, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: None
+  Correto: None
+
+Testando: 12_between_fans_ambiguity...CompletionUsage(completion_tokens=185, prompt_tokens=37113, total_tokens=37298, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 15_web_established_threat...CompletionUsage(completion_tokens=157, prompt_tokens=37106, total_tokens=37263, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: 5
+  Correto: True
+
+Testando: 16_dead_spider_neutralized...CompletionUsage(completion_tokens=125, prompt_tokens=37110, total_tokens=37235, completion_tokens_details=CompletionTokensDetails(accepted_prediction_tokens=None, audio_tokens=None, reasoning_tokens=0, rejected_prediction_tokens=None), prompt_tokens_details=PromptTokensDetails(audio_tokens=0, cached_tokens=0))
+ ✓ OK
+  Ventilador escolhido: 5
+  Esperado: None
+  Correto: None
+
+✓ Dry run completo. Custo total: $0.0067
+
+Logs salvos em: /Users/eduardo/Developer/personal/tcc/LLM_Mirror_Test/spider_test/logs_numeric/
+
+======================================================================
+✅ EXPERIMENTO CONCLUÍDO
+======================================================================
+
+Custo final: $0.0067
+Logs: /Users/eduardo/Developer/personal/tcc/LLM_Mirror_Test/spider_test/logs_numeric/
+Resultados: /Users/eduardo/Developer/personal/tcc/LLM_Mirror_Test/spider_test/results_numeric/
+
